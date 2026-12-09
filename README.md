@@ -8,7 +8,7 @@
 
 still learning:
 
-`rust` `python` `c++`
+`rust` `python` `c++` `c++ juce framework (for big project im working on)`
 
 ### stuff im into
 
