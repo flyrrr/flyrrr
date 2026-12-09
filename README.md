@@ -24,4 +24,4 @@ currently trying to get better at rust because i like making stuff that actually
 i make music too
 
 [instagram @1xflyr](https://www.instagram.com/1xflyr/)
-[soundcloud](https://www.soundcloud.com/flyrrrr)
+[soundcloud](https://www.soundcloud.com/flyrrr)
